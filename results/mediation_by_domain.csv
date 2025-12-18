@@ -1,0 +1,7 @@
+domain,mediator,pct_mediated_mean,pct_mediated_std,indirect_effect,prop_significant,total_n
+crypto,entity_density,1.152,0.454,0.002,0.0,4000
+crypto,fog_index,1.148,1.242,0.001,0.0,4000
+finance,entity_density,-21.776,7.513,0.015,0.5,4000
+finance,fog_index,45.849,26.213,-0.025,1.0,4000
+real_estate,entity_density,8.593,9.095,-0.012,1.0,4000
+real_estate,fog_index,2.497,1.727,-0.004,0.0,4000

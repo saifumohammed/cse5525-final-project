@@ -1,0 +1,13 @@
+{
+  "bitcoin_tweets": {
+    "thresholds": [
+      50
+    ],
+    "delta_below": [
+      0.001515917129863542
+    ],
+    "delta_above": [
+      -0.047619047619047616
+    ]
+  }
+}

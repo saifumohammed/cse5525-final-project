@@ -1,0 +1,65 @@
+# Data and Models (too large for git - teammates will download)
+/data/
+/models/
+
+# Large embedding files
+*.npy
+*.safetensors
+*.arrow
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.cache
+__pycache__/
+
+# HuggingFace cache (use system cache)
+.huggingface/
+
+# Model outputs and checkpoints
+checkpoints/
+outputs/
+runs/
+wandb/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+
+
